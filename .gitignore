@@ -1,0 +1,11 @@
+# OS and IDE
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Screenshots (add your own)
+screenshots/*.png
+screenshots/*.jpg
+!screenshots/.gitkeep
